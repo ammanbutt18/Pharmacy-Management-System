@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Amman Butt Pharmacy
 
 Customers use this web app to find and order medicines from pharmacies. Retailers use it to manage their stock, handle orders and answer complaints. It is built with JavaScript, React, HTML and plain CSS, with Node.js, Express, Mongoose and MongoDB on the backend. The frontend does not use Bootstrap or an external icon package.
@@ -120,3 +121,7 @@ The automated tests cover cart input validation, medicine stock validation and A
 Stock changes and order creation are separate database writes. Concurrent checkouts or a database failure can leave stock and orders inconsistent. Cancellation also restores stock separately from saving the order status. These operations need database transactions before the app can reliably handle concurrent orders; MongoDB transactions require a replica set or sharded deployment.
 
 The checkout displays cash on delivery. The project does not integrate an online payment service.
+=======
+# Pharmacy-Management-System
+Pharmacy Management System using React and MongoDB
+>>>>>>> 09369059387bf2c2253a054b9996b48d909ca9ff
